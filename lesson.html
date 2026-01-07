@@ -1,0 +1,53 @@
+<!-- lesson.html -->
+ <!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Урок Roblox Studio</title>
+  <link rel="stylesheet" href="styles/main.css" />
+  <link rel="stylesheet" href="styles/lesson.css" />
+  <!-- Подсветка кода -->
+<link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/lua.min.js"></script>
+
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+        hljs.highlightAll();
+    });
+</script>
+</head>
+<body>
+  <header class="site-header">
+    <h1 id="lesson-title">Загрузка урока...</h1>
+    <nav>
+      <a href="modules.html">← Назад к модулям</a>
+    </nav>
+    
+  </header>
+
+  <main class="lesson-main">
+    <section id="lesson-meta" class="lesson-meta"></section>
+
+    <section id="video-block" class="lesson-video"></section>
+
+    <section id="lesson-content" class="lesson-content"></section>
+
+    <section id="quiz-block" class="lesson-quiz"></section>
+    <section id="end-block" class="lesson-end"></section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Делай шаги по порядку, не спеши 🙂</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/js-yaml@4.1.0/dist/js-yaml.min.js"></script>
+
+<script src="scripts/router.js"></script>
+<script src="scripts/courseApi.js"></script>
+<script src="scripts/lesson-page.js"></script>
+
+</body>
+</html>

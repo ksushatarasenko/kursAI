@@ -1,0 +1,196 @@
+# MODUŁ 0 — Podstawy: AI to nie magia
+
+id: 0
+title: "🧩 MODUŁ 0: AI — to nie magia"
+description: "usunąć strach, mity i efekt «wow»"
+
+lessons:
+  - id: 1
+    title: "Lekcja 1. AI — to nie magia"
+    shortDescription: "Jak naprawdę działa sztuczna inteligencja"
+
+    content:
+
+      - type: text
+        title: "👋 Cześć!"
+        text: |
+          Na pewno słyszałeś(-aś) już słowa: <b>sztuczna inteligencja, AI, inteligentny program.</b>
+          <p>Możliwe, że:</p>
+          <ul>
+            <li>widziałeś(-aś) AI w grach 🎮</li>
+            <li>oglądałeś(-aś) filmy na YouTube 📺</li>
+            <li>albo już rozmawiałeś(-aś) z AI na czacie 💬</li>
+          </ul>
+          <p>Sprawdźmy więc, <b>czym to naprawdę jest.</b></p>
+
+      - type: text
+        title: "🤖 AI — to nie jest żywa istota"
+        text: |
+          <p>AI <b>nie jest człowiekiem</b> ani <b>zwierzęciem</b>.</p>
+          <p>Nie ma:</p>
+          <ul>
+            <li>myśli</li>
+            <li>uczuć</li>
+            <li>pragnień</li>
+            <li>nastroju</li>
+          </ul>
+          <p>AI nie potrafi:</p>
+          <ul>
+            <li>cieszyć się</li>
+            <li>obrażać</li>
+            <li>chcieć czegoś zrobić</li>
+          </ul>
+          <p>Po prostu <b>wykonuje swoją pracę.</b></p>
+
+      - type: text
+        title: "🧠 Czym więc jest AI?"
+        text: |
+          <p>AI to <b>program komputerowy</b>, który potrafi <b>pracować z tekstem, obrazami i liczbami oraz udzielać odpowiedzi.</b></p>
+          <p>Można to powiedzieć tak:</p>
+          <p><b>AI to bardzo szybki pomocnik, który potrafi zgadywać najbardziej pasujące odpowiedzi.</b></p>
+
+      - type: text
+        title: "🎭 AI — to nie człowiek"
+        text: |
+          <p>Czasem AI odpowiada tak, jakby wszystko rozumiało.</p>
+          <p>Ale to złudzenie.</p>
+          AI:
+          <ul>
+            <li>nie rozumie znaczenia słów</li>
+            <li>nie wie, co jest prawdą, a co nie</li>
+            <li>nie myśli jak człowiek</li>
+          </ul>
+          <p>Po prostu <b>zgaduje</b>, która odpowiedź <b>najbardziej pasuje</b>.</p>
+
+      - type: text
+        title: "🧠 Wyobraź sobie"
+        text: |
+          <p>Wyobraź sobie ucznia, który:</p>
+          <ul>
+            <li>przeczytał milion książek 📚</li>
+            <li>ale nigdy nie żył w prawdziwym świecie</li>
+          </ul>
+          <p>Potrafi:</p>
+          <ul>
+            <li>ładnie mówić</li>
+            <li>szybko odpowiadać</li>
+          </ul>
+          <p>Ale <b>nie rozumie życia</b>.</p>
+          <p>AI jest właśnie takie.</p>
+
+      - type: text
+        title: "👋 Bądźmy szczerzy"
+        text: |
+          Już wiesz, że AI to:
+          <ul>
+            <li>program</li>
+            <li>nie człowiek</li>
+            <li>nie robot z uczuciami</li>
+          </ul>
+          <p>Świetnie.</p>
+          <p>Teraz sprawdźmy, <b>jak AI tworzy odpowiedzi.</b></p>
+
+      - type: text
+        title: "🧠 W czym AI jest najlepsze"
+        text: |
+          <p>AI nie myśli, ale doskonale potrafi:</p>
+          <p><b>👉 znajdować podobieństwa</b></p>
+          Patrzy na:
+          <ul>
+            <li>słowa</li>
+            <li>kolejność słów</li>
+            <li>to, co często występuje razem</li>
+          </ul>
+          <p>I dochodzi do wniosku: <em>„Tak ludzie zwykle odpowiadają”.</em></p>
+
+      - type: text
+        title: "🔍 Jak AI odpowiada na pytanie"
+        text: |
+          <p>Kiedy piszesz do AI, dzieje się mniej więcej tak:</p>
+          <ol>
+            <li>Dzieli twój tekst na części</li>
+            <li>Sprawdza, do czego to jest podobne</li>
+            <li>Szuka podobnych przykładów</li>
+            <li>Wybiera najbardziej prawdopodobną odpowiedź</li>
+          </ol>
+          <p>Nie szuka „prawdy”.</p>
+          <p>Szukа <b>najlepiej pasującej odpowiedzi.</b></p>
+
+      - type: text
+        title: "🎯 Przykład"
+        text: |
+          <p>Pytasz AI: <em>„Dlaczego niebo jest niebieskie?”</em></p>
+          AI:
+          <ul>
+            <li>nie patrzy w niebo</li>
+            <li>nie sprawdza podręcznika</li>
+          </ul>
+          <p>Myśli raczej tak: <em>„Ludzie często o to pytają. Odpowiedź zwykle zaczyna się od światła”.</em></p>
+          <p>I <b>składa odpowiedź z podobnych wyjaśnień</b>.</p>
+
+      - type: text
+        title: "⚙️ Dlaczego AI może się mylić"
+        text: |
+          AI może:
+          <ul>
+            <li>pomylić fakty</li>
+            <li>pewnie powiedzieć coś nieprawdziwego</li>
+            <li>wymyślić coś, czego nigdy nie było</li>
+          </ul>
+          <p>Dlatego że: <em>zgaduje, a nie sprawdza.</em></p>
+
+      - type: text
+        title: "🧩 Ważna techniczna idea"
+        text: |
+          <p>AI nie przechowuje gotowych odpowiedzi.</p>
+          Ono:
+          <ul>
+            <li>nie kopiuje tekstów</li>
+            <li>nie pamięta poprzednich rozmów</li>
+            <li>nie wie, kim jesteś</li>
+          </ul>
+          <p>Każdą odpowiedź <b>tworzy od nowa.</b></p>
+
+      - type: text
+        title: "🎮 Mini-zadanie „Poczuj się jak AI”"
+        text: |
+          <p>Wyobraź sobie, że zadano ci pytanie, a ty:</p>
+          <ul>
+            <li>znasz wiele słów</li>
+            <li>ale nie znasz ich znaczenia</li>
+          </ul>
+          <p>Jak byś odpowiedział(-a)?</p>
+          <p>Zastanów się: <em>dlaczego AI czasem odpowiada dziwnie?</em></p>
+
+    quiz:
+      - question: "Co AI potrafi robić najlepiej?"
+        answers: ["Myśli jak człowiek", "Znajduje podobieństwa", "Rozumie znaczenie"]
+        correct: 1
+
+      - question: "Co się dzieje, gdy zadajesz AI pytanie?"
+        answers: ["AI szuka poprawnej odpowiedzi", "AI pamięta poprzednie rozmowy", "AI wybiera najbardziej prawdopodobną odpowiedź"]
+        correct: 2
+
+      - question: "Dlaczego AI może się mylić?"
+        answers: ["Bo się psuje", "Bo zgaduje, a nie sprawdza faktów", "Bo jest leniwe"]
+        correct: 1
+
+      - question: "Czy AI przechowuje gotowe odpowiedzi?"
+        answers: ["Tak, ma bazę odpowiedzi", "Tak, kopiuje z internetu", "Nie, tworzy odpowiedź za każdym razem od nowa"]
+        correct: 2
+
+      - question: "Dlaczego warto rozumieć, jak działa AI?"
+        answers: ["Żeby zawsze mu wierzyć", "Żeby używać go jako narzędzia i zauważać błędy", "Żeby było mądrzejsze"]
+
+        correct: 1
+
+    end:
+      - type: text
+        title: "⭐ Najważniejsze z tej lekcji"
+        text: |
+          <ul>
+            <li>AI działa na podobieństwach</li>
+            <li>AI wybiera najbardziej prawdopodobną odpowiedź</li>
+            <li>AI nie sprawdza faktów</li>
+          </ul>
+          <p>W kolejnej lekcji zobaczymy, gdzie spotykasz AI na co dzień i dlaczego jest tam potrzebne.</p>

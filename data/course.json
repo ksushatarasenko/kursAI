@@ -1,0 +1,34 @@
+{
+  "modules": [
+    {
+      "id": 0,
+      "title": "🧩 МОДУЛЬ 0: ИИ — это не магия",
+      "file": "modules/module0.yml"
+    },
+    {
+      "id": 1,
+      "title": "🧩 МОДУЛЬ 1: Что такое ИИ и как он «думает»",
+      "file": "modules/module1.yml"
+    },
+    {
+      "id": 2,
+      "title": "🧩 МОДУЛЬ 2: Как разговаривать с ИИ (промпты)",
+      "file": "modules/module2.yml"
+    },
+    {
+      "id": 3,
+      "title": "🧩 МОДУЛЬ 3: ИИ и творчество",
+      "file": "modules/module3.yml"
+    },
+    {
+      "id": 4,
+      "title": "🧩 МОДУЛЬ 4: ИИ, ошибки и ответственность",
+      "file": "modules/module4.yml"
+    },
+    {
+      "id": 5,
+      "title": "🧩 МОДУЛЬ 5: 🏁 ФИНАЛЬНЫЙ ПРОЕКТ КУРСА",
+      "file": "modules/module5.yml"
+    }
+  ]
+}
